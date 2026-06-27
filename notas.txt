@@ -1,1 +1,2 @@
 Puerto 443: Cifra trafico web HTTPS.
+Puerto 22: Conexion remota cifrada SSH.
